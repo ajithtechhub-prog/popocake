@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popo Cakes & Wine | Artisanal Plum Cakes & Homemade Wines</title>
+    <meta name="description" content="Experience the sophisticated pairing of deeply flavorful, meticulously aged plum cakes and signature homemade wines at Popo Cakes.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Material Symbols for Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="main-nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">POPO<span>CAKES</span></a>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="active">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#wine">Wines</a>
+                <a href="#order">Order Now</a>
+            </div>
+
+            <div class="nav-cta">
+                <button class="btn btn-primary btn-sm cart-badge" data-count="0" id="cart-btn">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                </button>
+                <button class="btn btn-secondary btn-sm" id="login-nav-btn">Login</button>
+                <div id="user-profile" style="display: none; align-items: center; gap: 10px; margin-left: 10px;">
+                    <span id="user-name" style="font-size: 0.8rem; font-weight: 500;"></span>
+                    <button class="btn btn-ghost btn-sm" id="logout-btn" style="padding: 4px 8px; font-size: 0.7rem;">Logout</button>
+                </div>
+            </div>
+
+            <button class="hamburger" id="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-bg-blob blob1"></div>
+        <div class="hero-bg-blob blob2"></div>
+        
+        <div class="hero-inner container">
+            <div class="hero-content reveal">
+                <span class="hero-eyebrow">EST. 2024 • Artisanal Excellence</span>
+                <h1 class="hero-title">Crafting Memories with <em>Rich Plum Cake</em> & Homemade Wine</h1>
+                <p class="hero-desc">Experience the sophisticated pairing of deeply flavorful, meticulously aged plum cakes and our signature homemade wines, crafted with passion and heritage.</p>
+                
+                <div class="hero-actions">
+                    <a href="#order" class="btn btn-primary">Order Now</a>
+                    <a href="#about" class="btn btn-secondary">Our Story</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">2y+</span>
+                        <span class="stat-label">Aged Wine</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Organic</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">4.9</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="hero-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?q=80&w=1280&auto=format&fit=crop" alt="Signature Plum Cake">
+                </div>
+                <div class="hero-badge">
+                    <div class="badge-icon">✨</div>
+                    <div class="badge-text">
+                        <strong>Signature Recipe</strong>
+                        <span>Traditional Artisanal Bake</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-bar">
+        <div class="marquee-track">
+            <span class="marquee-item">Small Batch Production</span>
+            <span class="marquee-item">Organic Grapes Only</span>
+            <span class="marquee-item">Meticulously Aged Cakes</span>
+            <span class="marquee-item">Artisanal Heritage</span>
+            <span class="marquee-item">Small Batch Production</span>
+            <span class="marquee-item">Organic Grapes Only</span>
+            <span class="marquee-item">Meticulously Aged Cakes</span>
+            <span class="marquee-item">Artisanal Heritage</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container about-inner">
+            <div class="about-img-grid reveal">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop" alt="Bakery Process">
+                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbad8f0f?q=80&w=800&auto=format&fit=crop" alt="Wine Pour">
+            </div>
+            <div class="about-content reveal">
+                <span class="section-eyebrow">Our Story</span>
+                <h2 class="section-title">The Sophisticated Maker</h2>
+                <div class="divider"></div>
+                <p>Every crumb is intentional. Discover our signature rich plum cakes and homemade wines, crafted with artisanal precision and warmth. Bridging the precision of professional pastry arts with the warmth of a home kitchen.</p>
+                
+                <ul class="feature-list">
+                    <li>Heritage recipes passed down through generations.</li>
+                    <li>Locally sourced, premium ingredients from organic farms.</li>
+                    <li>Patience in every process—from fermentation to baking.</li>
+                </ul>
+                
+                <a href="#order" class="btn btn-ghost" style="margin-top: 32px;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Artisanal Collection</span>
+                <h2 class="section-title">Explore Our Selection</h2>
+                <p>Meticulously crafted pairs designed to elevate your sensory experience.</p>
+            </div>
+
+            <div class="tabs reveal">
+                <button class="tab-btn active" data-tab="all">All Items</button>
+                <button class="tab-btn" data-tab="cakes">Signature Cakes</button>
+                <button class="tab-btn" data-tab="wines">Heritage Wines</button>
+            </div>
+
+            <div class="products-grid reveal" id="product-list">
+                <!-- Cake 1 -->
+                <div class="product-card" data-category="cakes">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?q=80&w=800&auto=format&fit=crop" alt="Classic Plum Cake">
+                        <div class="product-badge"><span class="chip">Aged 6 Months</span></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Rich Plum Cake</h3>
+                        <p>Steeped in premium spirits and loaded with organic dry fruits and secret spices.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$24.00</span>
+                            <button class="add-btn" aria-label="Add to cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wine 1 -->
+                <div class="product-card" data-category="wines">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1553361371-9bb220269788?q=80&w=800&auto=format&fit=crop" alt="Vintage Red Wine">
+                        <div class="product-badge"><span class="chip">Organic</span></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Vintage Grape Wine</h3>
+                        <p>Hand-pressed organic grapes, fermented for 2 years for a deep, robust finish.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$38.00</span>
+                            <button class="add-btn" aria-label="Add to cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cake 2 -->
+                <div class="product-card" data-category="cakes">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=800&auto=format&fit=crop" alt="Dark Chocolate Plum">
+                        <div class="product-badge"><span class="chip">Popular</span></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cocoa-Infused Plum</h3>
+                        <p>A modern twist on tradition with 70% dark chocolate and roasted walnuts.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$28.00</span>
+                            <button class="add-btn" aria-label="Add to cart">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wine Details Section -->
+    <section id="wine">
+        <div class="container wine-inner">
+            <div class="wine-content reveal">
+                <span class="section-eyebrow">The Cellar</span>
+                <h2 class="section-title">Homemade Wine Heritage</h2>
+                <p>Our homemade wines are crafted in small batches, designed specifically to complement the deep, complex flavors of our plum cakes. From robust reds to delicate dessert wines.</p>
+                
+                <div class="wine-features">
+                    <div class="wine-feat">
+                        <div class="wine-feat-icon">🍷</div>
+                        <div class="wine-feat-text">
+                            <strong>Small Batch Production</strong>
+                            <span>Quality over quantity, every bottle is numbered.</span>
+                        </div>
+                    </div>
+                    <div class="wine-feat">
+                        <div class="wine-feat-icon">🌿</div>
+                        <div class="wine-feat-text">
+                            <strong>Organic Grapes</strong>
+                            <span>Sourced from local sustainable vineyards.</span>
+                        </div>
+                    </div>
+                    <div class="wine-feat">
+                        <div class="wine-feat-icon">⏳</div>
+                        <div class="wine-feat-text">
+                            <strong>Aged Minimum 2 Years</strong>
+                            <span>Patience ensures the perfect balance of tannins.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wine-img reveal">
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=1280&auto=format&fit=crop" alt="Wine Barrels">
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">Artisanal Process</span>
+                <h2 class="section-title">How We Craft</h2>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card reveal">
+                    <span class="step-num">01</span>
+                    <div class="step-icon">🥣</div>
+                    <h3>Sourcing</h3>
+                    <p>Selecting the finest organic fruits and spices from local farmers.</p>
+                </div>
+                <div class="step-card reveal" style="transition-delay: 0.1s;">
+                    <span class="step-num">02</span>
+                    <div class="step-icon">🥃</div>
+                    <h3>Soaking</h3>
+                    <p>Fruit blends soaked for months in premium spirits for depth.</p>
+                </div>
+                <div class="step-card reveal" style="transition-delay: 0.2s;">
+                    <span class="step-num">03</span>
+                    <div class="step-icon">🔥</div>
+                    <h3>Baking</h3>
+                    <p>Slow-baked at low temperatures to retain moisture and flavor.</p>
+                </div>
+                <div class="step-card reveal" style="transition-delay: 0.3s;">
+                    <span class="step-num">04</span>
+                    <div class="step-icon">🍷</div>
+                    <h3>Pairing</h3>
+                    <p>Matched with our aged wines for the ultimate tasting experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order">
+        <div class="container order-inner">
+            <div class="order-info reveal">
+                <span class="section-eyebrow">Reserve Now</span>
+                <h2 class="section-title">Bring Popo Home</h2>
+                <p>We deliver our artisanal bakes and wines across the city. Each order is packed with care in eco-friendly, premium packaging.</p>
+                
+                <div class="contact-detail">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <span><strong>Boutique:</strong> 123 Artisanal Way, Bakery District</span>
+                </div>
+                <div class="contact-detail">
+                    <span class="material-symbols-outlined">call</span>
+                    <span><strong>Inquiries:</strong> +1 (555) 012-3456</span>
+                </div>
+                <div class="contact-detail">
+                    <span class="material-symbols-outlined">mail</span>
+                    <span><strong>Email:</strong> hello@popocakes.com</span>
+                </div>
+            </div>
+
+            <form class="order-form reveal" id="order-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="hello@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="product">Select Your Pairing</label>
+                    <select id="product" required>
+                        <option value="">Choose a product...</option>
+                        <option value="classic">Classic Plum Cake ($24)</option>
+                        <option value="cocoa">Cocoa-Infused Plum ($28)</option>
+                        <option value="wine">Vintage Grape Wine ($38)</option>
+                        <option value="bundle">The Signature Bundle ($55)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" rows="4" placeholder="Allergies, gift notes, or delivery instructions..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Order</button>
+                <p class="form-note">Estimated delivery: 2-3 business days. Payment processed on delivery.</p>
+                <div class="success-msg" id="success-msg">
+                    Thank you! Your order request has been sent. We'll contact you shortly.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand-name">POPO<span>CAKES</span></div>
+                    <p class="footer-desc">The Sophisticated Maker. Expertly crafted, deeply personal artisanal bakery and winery.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#menu">Plum Cakes</a></li>
+                        <li><a href="#wine">Homemade Wines</a></li>
+                        <li><a href="#order">Gift Bundles</a></li>
+                        <li><a href="#">Wholesale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#process">Artisanal Process</a></li>
+                        <li><a href="#">Baking Timeline</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Popo Cakes & Wine. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                    <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                    <a href="#" class="social-link" aria-label="Pinterest">PI</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top" title="Go to top">
+        <span class="material-symbols-outlined">expand_less</span>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Added to cart!</div>
+
+    <!-- Login Modal -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-login">&times;</button>
+            <div class="modal-header">
+                <h2>Welcome Back</h2>
+                <p>Login to manage your orders and favorites.</p>
+            </div>
+            <form id="login-form" class="modal-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="hello@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <div id="login-error" class="error-msg" style="display: none; color: #ff4444; font-size: 0.85rem; margin-bottom: 15px;">
+                    Invalid email or password. Please try again.
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+            </form>
+            <div class="modal-footer">
+                <p>Don't have an account? <a href="#">Contact us</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
